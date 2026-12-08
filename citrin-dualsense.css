@@ -9,7 +9,7 @@ html,body{background:transparent !important;margin:0 !important;padding:0 !impor
 .custom .stick,.custom .face,.custom .button,.custom .bumper,.custom .trigger,.custom .back,.custom .start,.custom .touchpad,.custom .meta{position:absolute !important;float:none !important;margin:0 !important;transform-origin:50% 50%;background-repeat:no-repeat !important;background-size:100% 100% !important;background-position:0 0 !important;box-sizing:border-box}
 .custom .face,.custom .button,.custom .bumper,.custom .trigger,.custom .back,.custom .start,.custom .touchpad,.custom .meta{opacity:0}
 .custom .face.pressed,.custom .button.pressed,.custom .bumper.pressed,.custom .back.pressed,.custom .start.pressed,.custom .touchpad.pressed,.custom .meta.pressed{opacity:1}
-.custom .stick{z-index:5}
+.custom .stick{z-index:5;zoom:2.2}
 .custom .stick::after{content:"";position:absolute;inset:0;opacity:0}
 .custom .stick.pressed::after{opacity:1}
 
