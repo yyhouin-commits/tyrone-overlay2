@@ -1,0 +1,35 @@
+/* Citrin DualSense skin for GamepadViewer  (design canvas 950x560, everything is %-based so it scales with the Browser Source) */
+html,body{background:transparent !important;margin:0 !important;padding:0 !important;overflow:hidden !important}
+.controller.custom{position:absolute !important;left:50% !important;top:50% !important;margin:0 !important;transform:translate(-50%,-50%) !important;
+ width:min(100vw, calc(100vh * 950 / 560)) !important;height:auto !important;aspect-ratio:950 / 560 !important;background:url(https://yyhouin.github.io/tyrone-controller/assets/base.png) 0 0/100% 100% no-repeat !important}
+.custom.disconnected{background:url(https://yyhouin.github.io/tyrone-controller/assets/base.png) 0 0/100% 100% no-repeat !important}
+.custom.disconnected div{display:none}
+.custom .quadrant{display:none !important}
+.custom .sticks,.custom .dpad,.custom .abxy,.custom .arrows,.custom .bumpers,.custom .triggers{position:absolute !important;left:0 !important;top:0 !important;width:100% !important;height:100% !important;margin:0 !important;pointer-events:none}
+.custom .stick,.custom .face,.custom .button,.custom .bumper,.custom .trigger,.custom .back,.custom .start,.custom .touchpad,.custom .meta{position:absolute !important;float:none !important;margin:0 !important;transform-origin:50% 50%;background-repeat:no-repeat !important;background-size:100% 100% !important;background-position:0 0 !important;box-sizing:border-box}
+.custom .face,.custom .button,.custom .bumper,.custom .trigger,.custom .back,.custom .start,.custom .touchpad,.custom .meta{opacity:0}
+.custom .face.pressed,.custom .button.pressed,.custom .bumper.pressed,.custom .back.pressed,.custom .start.pressed,.custom .touchpad.pressed,.custom .meta.pressed{opacity:1}
+.custom .stick{z-index:5}
+.custom .stick::after{content:"";position:absolute;inset:0;opacity:0}
+.custom .stick.pressed::after{opacity:1}
+
+.custom .stick.left{left:28.0211%;top:48.8571%;width:12.6316%;height:21.4286%;background:url(https://yyhouin.github.io/tyrone-controller/assets/stick-l.png) 0 0/100% 100% no-repeat !important;}
+.custom .stick.left::after{background:url(https://yyhouin.github.io/tyrone-controller/assets/stick-l-down.png) 0 0/100% 100% no-repeat !important;}
+.custom .stick.right{left:59.2737%;top:48.7143%;width:12.6316%;height:21.4286%;background:url(https://yyhouin.github.io/tyrone-controller/assets/stick-r.png) 0 0/100% 100% no-repeat !important;}
+.custom .stick.right::after{background:url(https://yyhouin.github.io/tyrone-controller/assets/stick-r-down.png) 0 0/100% 100% no-repeat !important;}
+.custom .face.up{left:16.7368%;top:23.7500%;width:8.1053%;height:15.3571%;background:url(https://yyhouin.github.io/tyrone-controller/assets/dpad-up.png) 0 0/100% 100% no-repeat !important;}
+.custom .face.down{left:16.7368%;top:37.6786%;width:8.1053%;height:15.3571%;background:url(https://yyhouin.github.io/tyrone-controller/assets/dpad-down.png) 0 0/100% 100% no-repeat !important;}
+.custom .face.left{left:11.8947%;top:31.6071%;width:9.3684%;height:13.7500%;background:url(https://yyhouin.github.io/tyrone-controller/assets/dpad-left.png) 0 0/100% 100% no-repeat !important;}
+.custom .face.right{left:20.4211%;top:31.6071%;width:9.3684%;height:13.5714%;background:url(https://yyhouin.github.io/tyrone-controller/assets/dpad-right.png) 0 0/100% 100% no-repeat !important;}
+.custom .button.a{left:76.0000%;top:41.5179%;width:7.5789%;height:12.8571%;background:url(https://yyhouin.github.io/tyrone-controller/assets/face-a.png) 0 0/100% 100% no-repeat !important;}
+.custom .button.b{left:82.0000%;top:31.5179%;width:7.5789%;height:12.8571%;background:url(https://yyhouin.github.io/tyrone-controller/assets/face-b.png) 0 0/100% 100% no-repeat !important;}
+.custom .button.x{left:69.6316%;top:31.5179%;width:7.5789%;height:12.8571%;background:url(https://yyhouin.github.io/tyrone-controller/assets/face-x.png) 0 0/100% 100% no-repeat !important;}
+.custom .button.y{left:75.7895%;top:21.6964%;width:7.5789%;height:12.8571%;background:url(https://yyhouin.github.io/tyrone-controller/assets/face-y.png) 0 0/100% 100% no-repeat !important;}
+.custom .bumper.left{left:14.0000%;top:10.0000%;width:13.6842%;height:11.4286%;background:url(https://yyhouin.github.io/tyrone-controller/assets/bumper-l.png) 0 0/100% 100% no-repeat !important;}
+.custom .bumper.right{left:71.6842%;top:10.0000%;width:13.6842%;height:11.4286%;background:url(https://yyhouin.github.io/tyrone-controller/assets/bumper-r.png) 0 0/100% 100% no-repeat !important;}
+.custom .trigger.left{left:14.6316%;top:5.3571%;width:12.6316%;height:11.9643%;background:url(https://yyhouin.github.io/tyrone-controller/assets/trigger-l.png) 0 0/100% 100% no-repeat !important;}
+.custom .trigger.right{left:72.1053%;top:5.3571%;width:12.6316%;height:11.9643%;background:url(https://yyhouin.github.io/tyrone-controller/assets/trigger-r.png) 0 0/100% 100% no-repeat !important;}
+.custom .back{left:24.6316%;top:17.3214%;width:4.9474%;height:10.5357%;background:url(https://yyhouin.github.io/tyrone-controller/assets/pill-back.png) 0 0/100% 100% no-repeat !important;}
+.custom .start{left:70.5263%;top:16.9643%;width:4.7368%;height:10.8929%;background:url(https://yyhouin.github.io/tyrone-controller/assets/pill-start.png) 0 0/100% 100% no-repeat !important;}
+.custom .touchpad{left:28.6316%;top:22.3214%;width:42.1053%;height:30.0000%;background:url(https://yyhouin.github.io/tyrone-controller/assets/touchpad.png) 0 0/100% 100% no-repeat !important;}
+.custom .meta{left:47.6842%;top:53.2143%;width:6.4211%;height:10.1786%;background:url(https://yyhouin.github.io/tyrone-controller/assets/meta.png) 0 0/100% 100% no-repeat !important;}
